@@ -1,0 +1,14 @@
+// Signature format: 6.0
+// - style=java
+package com.android.server.deviceconfig {
+
+  public class DeviceConfigInit {
+  }
+
+  public static class DeviceConfigInit.Lifecycle extends com.android.server.SystemService {
+    ctor public DeviceConfigInit.Lifecycle(@NonNull android.content.Context);
+    method public void onStart();
+  }
+
+}
+
